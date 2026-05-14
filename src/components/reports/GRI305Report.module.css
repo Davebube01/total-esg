@@ -1,0 +1,259 @@
+.report {
+  flex: 1;
+  overflow-y: auto;
+  background: var(--background-primary);
+}
+
+.header {
+  background: var(--navy);
+  padding: 18px 22px;
+}
+
+.headerTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 500;
+  color: #fff;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.55);
+  margin: 2px 0 0;
+}
+
+.meta {
+  text-align: right;
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.45);
+  line-height: 1.6;
+}
+
+.meta p {
+  margin: 0;
+}
+
+.badges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.headerBadge {
+  font-size: 9px;
+  padding: 3px 8px;
+  border-radius: 10px;
+  font-weight: 500;
+  background: rgba(61, 132, 239, 0.25);
+  color: #B5D4F4;
+  border: 0.5px solid rgba(61, 132, 239, 0.3);
+}
+
+.content {
+  padding: 16px 20px;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  background: var(--background-secondary);
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.code {
+  font-size: 10px;
+  font-weight: 500;
+  color: #185FA5;
+  background: var(--light-blue);
+  padding: 2px 7px;
+  border-radius: 10px;
+  font-family: var(--font-mono, monospace);
+}
+
+.sectionTitle {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.required {
+  font-size: 10px;
+  color: var(--text-secondary);
+  margin-left: auto;
+}
+
+.tableScroll {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+  margin-bottom: 8px;
+  table-layout: fixed;
+}
+
+.table th {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  padding: 6px 10px;
+  text-align: left;
+  border-bottom: 0.5px solid var(--border-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.table td {
+  padding: 6px 10px;
+  border-bottom: 0.5px solid var(--border-tertiary);
+  text-align: left;
+}
+
+.num {
+  text-align: left;
+}
+
+.mono {
+  font-family: var(--font-mono, monospace);
+  color: var(--text-primary);
+}
+
+.share {
+  font-size: 10px;
+  color: var(--text-secondary);
+}
+
+.std {
+  font-size: 9px;
+  color: var(--text-tertiary);
+  font-family: var(--font-mono, monospace);
+}
+
+.totalRow {
+  background: var(--background-secondary);
+  font-weight: 500;
+}
+
+.entityTag {
+  font-size: 9px;
+  padding: 2px 6px;
+  border-radius: 10px;
+  background: var(--light-navy);
+  color: var(--navy);
+  font-weight: 500;
+}
+
+.sourceText {
+  font-size: 10px;
+  color: var(--text-secondary);
+}
+
+.narrative {
+  background: var(--background-secondary);
+  border-radius: 8px;
+  padding: 9px 12px;
+}
+
+.narrative p {
+  margin: 0;
+  font-size: 11px;
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+.intensityGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.intensityCard {
+  background: var(--background-secondary);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.intensityLabel {
+  font-size: 10px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.intensityValue {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text-primary);
+  font-family: var(--font-mono, monospace);
+}
+
+.intensityUnit {
+  font-size: 9px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.auditSection {
+  border: 0.5px solid var(--border-tertiary);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-top: 24px;
+}
+
+.auditTitle {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin: 0 0 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.auditItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 5px 0;
+  border-bottom: 0.5px solid var(--border-tertiary);
+}
+
+.auditItem:last-child {
+  border-bottom: none;
+}
+
+.auditArrow {
+  font-size: 12px;
+  color: var(--text-secondary);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.auditText {
+  font-size: 10px;
+  color: var(--text-secondary);
+  flex: 1;
+  line-height: 1.5;
+}
+
+.auditTime {
+  font-size: 10px;
+  color: var(--text-tertiary);
+  font-family: var(--font-mono, monospace);
+  flex-shrink: 0;
+}

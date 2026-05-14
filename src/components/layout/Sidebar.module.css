@@ -1,0 +1,145 @@
+.sidebar {
+  width: 200px;
+  flex-shrink: 0;
+  background: var(--navy);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.logoWrapper {
+  padding: 16px 14px 10px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.header {
+  padding: 16px 14px 12px;
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.12);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  marginBottom: 4px;
+}
+
+.logo {
+  width: 22px;
+  height: 22px;
+  background: var(--blue);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 12px;
+}
+
+.brandName {
+  font-size: 11px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tagline {
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.nav {
+  margin-top: 8px;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+  border-right: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.navItem:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+}
+
+.active {
+  color: var(--blue);
+  background: rgba(61, 132, 239, 0.2);
+  border-right: 2px solid var(--blue);
+}
+
+.icon {
+  font-size: 14px;
+}
+
+.entitiesSection {
+  padding: 8px 14px 14px;
+  margin-top: auto;
+}
+
+.sectionTitle {
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.35);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.entityItem {
+  background: rgba(255, 255, 255, 0.06);
+  border: 0.5px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  padding: 5px 8px;
+  margin-bottom: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.entityItem:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.entityActive {
+  background: rgba(61, 132, 239, 0.15);
+  border: 0.5px solid rgba(61, 132, 239, 0.4);
+}
+
+.entityLabel {
+  font-size: 10px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.entitySub {
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.logoutSection {
+  padding: 10px 14px 16px;
+  border-top: 0.5px solid rgba(255, 255, 255, 0.1);
+}
+
+.logoutBtn {
+  width: 100%;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 0.5px solid rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.logoutBtn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}

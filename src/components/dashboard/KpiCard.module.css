@@ -1,0 +1,31 @@
+.card {
+  background: var(--background-secondary);
+  border-radius: 8px;
+  padding: 10px 12px;
+  flex: 1;
+  min-width: 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.label {
+  font-size: 10px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.value {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.sub {
+  font-size: 10px;
+  margin-top: 3px;
+}

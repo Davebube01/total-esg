@@ -1,0 +1,79 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: var(--background-primary);
+  border-bottom: 0.5px solid var(--border-tertiary);
+  z-index: 10;
+}
+
+.logoWrapper {
+  display: flex;
+  align-items: center;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logoContainer {
+  width: 24px;
+  height: 24px;
+  background: var(--navy);
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo {
+  color: #fff;
+  font-size: 13px;
+}
+
+.brandInfo {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.brandName {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--navy);
+}
+
+.demoTag {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.nav {
+  display: flex;
+  gap: 4px;
+}
+
+.navButton {
+  font-size: 11px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  border: 0.5px solid var(--border-tertiary);
+  background: transparent;
+  color: var(--text-secondary);
+  transition: all 0.15s ease;
+}
+
+.navButton:hover {
+  background: var(--background-secondary);
+  color: var(--text-primary);
+}
+
+.active {
+  background: var(--navy) !important;
+  color: #fff !important;
+  border-color: var(--navy);
+}

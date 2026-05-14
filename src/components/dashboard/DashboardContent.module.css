@@ -1,0 +1,142 @@
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 18px;
+  background: var(--background-primary);
+  border-bottom: 0.5px solid var(--border-tertiary);
+  flex-shrink: 0;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.parent {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.current {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.actionBtn {
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  border: 0.5px solid var(--border-tertiary);
+  background: transparent;
+  color: var(--text-secondary);
+  transition: all 0.2s;
+}
+
+.actionActive {
+  background: var(--navy);
+  color: #fff;
+  border-color: var(--navy);
+}
+
+.scrollArea {
+  padding: 14px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.kpiGrid {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.chartsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.card {
+  background: var(--background-primary);
+  border: 0.5px solid var(--border-tertiary);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.cardTitle {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.driverSection {
+  border-top: 0.5px solid var(--border-tertiary);
+  padding-top: 8px;
+  margin-top: 4px;
+}
+
+.driverLabel {
+  font-size: 10px;
+  color: var(--text-secondary);
+  margin-bottom: 2px;
+}
+
+.driverValue {
+  font-size: 11px;
+  color: var(--text-primary);
+}
+
+.progressContent {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.progressInfo {
+  font-size: 10px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.progressCount {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.progressBaseline {
+  color: var(--text-tertiary);
+}
+
+.statusBadges {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.count {
+  font-size: 10px;
+  margin-right: 8px;
+}

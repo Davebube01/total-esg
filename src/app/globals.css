@@ -1,0 +1,74 @@
+:root {
+  --navy: #0C1465;
+  --blue: #3D84EF;
+  --light-blue: #E6F1FB;
+  --light-navy: #E8EAF6;
+  --green-bg: #E1F5EE;
+  --green-text: #0F6E56;
+  --amber-bg: #FAEEDA;
+  --amber-text: #633806;
+  
+  --border-tertiary: #e5e5e5;
+  --border-secondary: #ccc;
+  
+  --text-primary: #111;
+  --text-secondary: #666;
+  --text-tertiary: #aaa;
+  
+  --background-primary: #fff;
+  --background-secondary: #f8f8f8;
+  --background-tertiary: #f2f2f0;
+
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  font-family: var(--font-sans);
+  background-color: var(--background-tertiary);
+  color: var(--text-primary);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  background: none;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+table {
+  border-spacing: 0;
+}
+
+/* Custom Scrollbar for a premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.2);
+}

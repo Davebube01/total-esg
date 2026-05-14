@@ -1,0 +1,28 @@
+export const THEME = {
+  COLORS: {
+    NAVY: "#0C1465",
+    BLUE: "#3D84EF",
+    LIGHT_BLUE: "#E6F1FB",
+    LIGHT_NAVY: "#E8EAF6",
+    GREEN_BG: "#E1F5EE",
+    GREEN_TEXT: "#0F6E56",
+    AMBER_BG: "#FAEEDA",
+    AMBER_TEXT: "#633806",
+    SUCCESS_BG: "#e6f9f0",
+    SUCCESS_TEXT: "#0F6E56",
+    WARNING_BG: "#fff8e6",
+    WARNING_TEXT: "#854F0B",
+    DANGER_BG: "#fef2f2",
+    DANGER_TEXT: "#991b1b",
+    BORDER: "#e5e5e5",
+    TEXT_PRIMARY: "#111111",
+    TEXT_SECONDARY: "#666666",
+    TEXT_TERTIARY: "#aaaaaa",
+    BACKGROUND_PRIMARY: "#ffffff",
+    BACKGROUND_SECONDARY: "#f8f8f8",
+    BACKGROUND_TERTIARY: "#f2f2f0",
+  },
+  FONTS: {
+    SANS: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif",
+  },
+} as const;

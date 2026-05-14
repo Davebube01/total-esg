@@ -1,0 +1,48 @@
+z.tableWrapper {
+  background: var(--background-primary);
+  border: 0.5px solid var(--border-tertiary);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.title {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+  table-layout: fixed;
+}
+
+.table th {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  padding: 5px 8px;
+  text-align: left;
+  border-bottom: 0.5px solid var(--border-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.table td {
+  padding: 6px 8px;
+  border-bottom: 0.5px solid var(--border-tertiary);
+}
+
+.primaryText {
+  color: var(--text-primary);
+}
+
+.unitText {
+  color: var(--text-secondary);
+  font-size: 10px;
+  font-family: var(--font-mono, monospace);
+}
